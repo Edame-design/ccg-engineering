@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import HeroGallery from "../../components/HeroGallery/HeroGallery";
+import HeroGallery from "../../components/heroGallery/HeroGallery";
 import heroData from "../../data/heroData";
 
 function Hero() {
