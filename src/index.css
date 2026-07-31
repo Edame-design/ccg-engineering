@@ -1,0 +1,21 @@
+@import "tailwindcss";
+.heading-font {
+  font-family: "Barlow Condensed", sans-serif;
+}
+
+.body-font {
+  font-family: "Inter", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+  background: #0f172a;
+}
+
+html{
+    scroll-behavior:smooth;
+}
