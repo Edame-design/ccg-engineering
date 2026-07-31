@@ -1,5 +1,5 @@
 import Navbar from "./components/Navbar/Navbar";
-import Hero from "./sections/Hero/Hero";
+import Hero from "./sections/hero/Hero";
 import About from "./sections/About/About";
 import Services from "./sections/Services/Services";
 import Projects from "./sections/Projects/Projects";
